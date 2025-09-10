@@ -1,0 +1,41 @@
+.flowers-intro {
+  /* Estilos que estaban en 'body' */
+  background: #042e4b;
+  color: #fff;
+  font: 19px/1.5 "Fira Sans Extra Condensed", Helvetica, Helvetica Neue, Arial;
+  height: 100vh;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+
+  /* Estilos propios de la clase .intro */
+  background-image: url("https://s3-us-west-2.amazonaws.com/s.cdpn.io/579121/sky-backr2.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+  z-index: -1;
+}
+
+.flowers-intro figure,
+.flowers-intro image {
+  margin: 0;
+  padding: 0;
+}
+
+.flowers-intro .tulips {
+  bottom: -10px;
+  left: 0;
+  overflow: hidden;
+  position: absolute;
+  text-align: center;
+  width: 100%;
+  z-index: 1;
+}
+
+/* Ocultamos las formas finales de los tallos */
+.flowers-intro .stemEnd1,
+.flowers-intro .stemEnd2,
+.flowers-intro .stemEnd3,
+.flowers-intro .stemEnd4 {
+  visibility: hidden;
+}
